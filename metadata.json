@@ -1,0 +1,6 @@
+{
+  "name": "Conta Empresarial",
+  "description": "Plataforma fiscal y contable en México con Generador oficial de RFC para Persona Física y Persona Moral, directorio de clientes y emisión de CFDI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
